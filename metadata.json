@@ -1,0 +1,6 @@
+{
+  "name": "CodexLab — Interactive Coding Tutor",
+  "description": "A step-by-step interactive coding tutor for Python, Rust, JavaScript, and more with bite-sized lessons, tiny coding exercises, Socratic hints, and detailed code reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
